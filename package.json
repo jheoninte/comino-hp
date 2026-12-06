@@ -4,8 +4,10 @@
   "private": true,
   "description": "Comino corporate website on Cloudflare Pages",
   "scripts": {
-    "build": "node scripts/build-legal.mjs && node scripts/build-ko.mjs",
-    "check": "node scripts/check.mjs"
+    "build": "node scripts/build-legal.mjs && node scripts/build-ko.mjs && node scripts/build-seo.mjs",
+    "check": "node scripts/check.mjs && node scripts/check-seo.mjs"
   },
-  "engines": { "node": ">=20" }
+  "engines": {
+    "node": ">=20"
+  }
 }

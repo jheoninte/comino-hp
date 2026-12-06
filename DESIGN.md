@@ -1,11 +1,26 @@
 # Comino visual direction
 
-The user owns mnatura.app and explicitly requests a similar design. Preserve its spacious centered hero, pale lavender/rose light fields, restrained rounded components and quiet corporate information table. Adapt the content to Comino's story games and Japan business support rather than presenting it as a casual-game-only studio.
+The owner initially requested mnatura.app's spacious light corporate style, then requested more deliberate design and less of a generic AI template. Keep the light canvas, purple brand, two-business structure and Japanese default; replace centered slogans, gradient surfaces and decorative value cards with specific content and official game imagery.
 
-- Background #FCFAF7; alternate surface #F3F1ED; ink #25232D; muted #67636E; purple #6646B5; rose #C55F91.
-- Japanese system sans: Noto Sans JP when locally available, Hiragino, Yu Gothic, Meiryo. No external font requests.
-- Center the hero and section introductions; left-align descriptive cards and company information. Content width 1040px, prose width 660px.
-- Reuse official Comino artwork. No invented titles, release dates, company capital or establishment date.
-- No autoplay carousel or reveal dependency. Content remains available without JavaScript. Respect reduced motion, visible keyboard focus and narrow viewports.
+The visual anchor is Comino character artwork beside a Japanese editorial headline. Other sections remain quiet: an asymmetric company introduction, two-column game genres, text-led business-support list and corporate information table.
 
-The skill search recommended soft pink/lavender, spacious hero/features and a CTA. The supplied reference takes precedence over the generic Swiss-style suggestion and Latin font pairing.
+Palette: paper #FFFEFD, lavender surface #F5F3F7, ink #29232E, muted #68616D, plum #624578, contact panel #33273E. No decorative gradients or generic statistics.
+
+Type: local Japanese sans for information; Yu Mincho/Hiragino Mincho for the short Japanese headline. Korean uses local Batang/serif for its headline and platform sans for body content. No downloaded fonts.
+
+Layout: 1100px information grid, 1160px hero; left-aligned. One substantive artwork feature in the hero. Buttons have 5px corners; media has 5–6px corners. No universal pill/card treatment.
+
+Mobile: language choices beside brand, navigation on second row. Hero stacks. All links have 40–44px target height. Visible focus, reduced motion, no hidden-on-load content or autoplay.
+
+## Content constraints
+
+- Japanese default; /ko/ translated homepage. Legal originals stay Japanese, labeled in Korean footer.
+- Company name stays two lines, with equal-size Japanese and English names.
+- Registration/permit numbers in footer and sales disclosure only, not company overview.
+- No standalone footer wordmark; preserve copyright.
+- No invented clients, awards, release counts or dates.
+- Official Comino artwork only; social JPEG is an export of existing artwork.
+
+## Verification
+
+Use frontend-design and Vercel web-design-guidelines; inspect actual desktop/mobile screenshots and language navigation. SEO validation is separate from visual judgment. See SEO.md for implementation and limits.

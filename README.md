@@ -33,3 +33,9 @@ Domain registration and renewal remain with XServer Domain. Cloudflare nameserve
 ## Languages
 
 Japanese is the default at `/`. Korean is available at `/ko/` through the header language links. `scripts/build-ko.mjs` translates the shared homepage layout during the build. Legal documents remain the original Japanese versions and are explicitly labeled as Japanese in the Korean footer. Registration numbers remain in every footer and in the Japanese sales disclosure, rather than the company overview table.
+
+## SEO and design maintenance
+
+`npm run build` also generates canonical metadata, language alternatives, Open Graph/Twitter tags, structured data and the XML sitemap using `scripts/build-seo.mjs`. Run `npm run check` before deployment. See `SEO.md` for scope and `DESIGN.md` for the current design direction.
+
+Design review uses the installed Vercel `web-design-guidelines` skill (https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines) and the existing frontend-design skill.
