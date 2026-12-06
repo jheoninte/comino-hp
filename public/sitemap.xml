@@ -5,4 +5,7 @@
 <url><loc>https://comino.co.jp/terms</loc></url>
 <url><loc>https://comino.co.jp/privacy</loc></url>
 <url><loc>https://comino.co.jp/tokushoho</loc></url>
+<url><loc>https://comino.co.jp/usnote/</loc><xhtml:link rel="alternate" hreflang="ja" href="https://comino.co.jp/usnote/"/><xhtml:link rel="alternate" hreflang="ko" href="https://comino.co.jp/usnote/ko/"/><xhtml:link rel="alternate" hreflang="en" href="https://comino.co.jp/usnote/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://comino.co.jp/usnote/"/></url>
+<url><loc>https://comino.co.jp/usnote/ko/</loc><xhtml:link rel="alternate" hreflang="ja" href="https://comino.co.jp/usnote/"/><xhtml:link rel="alternate" hreflang="ko" href="https://comino.co.jp/usnote/ko/"/><xhtml:link rel="alternate" hreflang="en" href="https://comino.co.jp/usnote/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://comino.co.jp/usnote/"/></url>
+<url><loc>https://comino.co.jp/usnote/en/</loc><xhtml:link rel="alternate" hreflang="ja" href="https://comino.co.jp/usnote/"/><xhtml:link rel="alternate" hreflang="ko" href="https://comino.co.jp/usnote/ko/"/><xhtml:link rel="alternate" hreflang="en" href="https://comino.co.jp/usnote/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://comino.co.jp/usnote/"/></url>
 </urlset>

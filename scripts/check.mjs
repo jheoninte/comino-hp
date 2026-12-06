@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 const root = new URL('../public/', import.meta.url);
 for (const name of readdirSync(root, { recursive: true }).filter(f => f.endsWith('.html'))) {
   const html = readFileSync(new URL(name, root), 'utf8');
-  assert(html.includes(name.startsWith('ko') ? 'lang="ko"' : 'lang="ja"'), `${name}: incorrect page language`);
+  const lang = name.startsWith('usnote/en') ? 'en' : name.startsWith('ko') || name.startsWith('usnote/ko') ? 'ko' : 'ja';
+  assert(html.includes(`lang="${lang}"`), `${name}: incorrect page language`);
   assert(html.includes('name="viewport"'), `${name}: missing viewport`);
   assert(!html.includes('cs@comino.app'), `${name}: obsolete contact`);
   for (const [, path] of html.matchAll(/(?:href|src)="(\/[^"#?]*)(?:[?#][^"]*)?"/g)) {
