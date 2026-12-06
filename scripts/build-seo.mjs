@@ -1,4 +1,4 @@
-import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 
 const root = new URL('../public/', import.meta.url);
 const origin = 'https://comino.co.jp';
@@ -20,7 +20,7 @@ const organization = {
 };
 const website = { '@type': 'WebSite', '@id': `${origin}/#website`, name: 'COMINO株式会社', alternateName: ['COMINO', 'コミノ', '코미노'], url: `${origin}/`, inLanguage: ['ja', 'ko'], publisher: { '@id': organization['@id'] } };
 for (const [file, data] of Object.entries(metadata)) {
- let html = readFileSync(new URL(file, root), 'utf8');
+ let html = readFileSync(new URL(file, root), 'utf8').replaceAll('\r\n', '\n');
  html = html.replace(/<title>[\s\S]*?<\/title>/, '').replace(/<meta (?:name="(?:description|robots|twitter:[^"]+)"|property="og:[^"]+")[^>]*>/g, '')
    .replace(/<link rel="(?:canonical|alternate)"[^>]*>/g, '').replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g, '');
  const page = { '@type': 'WebPage', '@id': `${origin}${data.path}#webpage`, url: `${origin}${data.path}`, name: data.title, description: data.description, inLanguage: data.lang, isPartOf: { '@id': website['@id'] }, about: { '@id': organization['@id'] } };
@@ -49,7 +49,7 @@ for (const [file, data] of Object.entries(metadata)) {
   <meta name="twitter:image" content="${origin}/assets/og-comino.jpg">
   <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph })}</script>
  `;
- html = html.replace('</head>', `${seo}</head>`).replace(/\n[ \t]*\n(?:[ \t]*\n)+/g, '\n\n');
+ html = html.replace('</head>', `${seo}</head>`).replace(/[ \t]+\n/g, '\n').replace(/\n{3,}/g, '\n\n');
  writeFileSync(new URL(file, root), html);
 }
 const alternate = path => `<xhtml:link rel="alternate" hreflang="ja" href="${origin}/"/><xhtml:link rel="alternate" hreflang="ko" href="${origin}/ko/"/><xhtml:link rel="alternate" hreflang="x-default" href="${origin}/"/>`;
