@@ -6,7 +6,7 @@ The visual anchor is Comino character artwork beside a Japanese editorial headli
 
 Palette: paper #FFFEFD, lavender surface #F5F3F7, ink #29232E, muted #68616D, plum #624578, contact panel #33273E. No decorative gradients or generic statistics.
 
-Type: local Japanese sans for information; Yu Mincho/Hiragino Mincho for the short Japanese headline. Korean uses local Batang/serif for its headline and platform sans for body content. No downloaded fonts.
+Type: one self-hosted family per language throughout: Noto Sans JP Variable for Japanese and Noto Sans KR Variable for Korean, including headings, Latin text, navigation and company information. Variable weights provide hierarchy without switching families. Fontsource 5.3.1, SIL Open Font License; unicode subsets load only as needed.
 
 Layout: 1100px information grid, 1160px hero; left-aligned. One substantive artwork feature in the hero. Buttons have 5px corners; media has 5–6px corners. No universal pill/card treatment.
 

@@ -39,3 +39,5 @@ Japanese is the default at `/`. Korean is available at `/ko/` through the header
 `npm run build` also generates canonical metadata, language alternatives, Open Graph/Twitter tags, structured data and the XML sitemap using `scripts/build-seo.mjs`. Run `npm run check` before deployment. See `SEO.md` for scope and `DESIGN.md` for the current design direction.
 
 Design review uses the installed Vercel `web-design-guidelines` skill (https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines) and the existing frontend-design skill.
+
+Fonts: self-hosted Noto Sans JP Variable and Noto Sans KR Variable (Fontsource 5.3.1). SIL Open Font License copies are in `public/assets/fonts/jp/LICENSE` and `public/assets/fonts/kr/LICENSE`. Each language uses one family across headings and body text.
