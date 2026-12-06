@@ -1,0 +1,11 @@
+{
+  "name": "comino-hp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Comino corporate website on Cloudflare Pages",
+  "scripts": {
+    "build": "node scripts/build-legal.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "engines": { "node": ">=20" }
+}
