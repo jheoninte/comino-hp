@@ -4,7 +4,7 @@
 
 App landing pages: `/usnote/` (Japanese), `/usnote/ko/` (Korean), `/usnote/en/` (English). `www.comino.co.jp/usnote/` follows the existing redirect to `comino.co.jp/usnote/`.
 
-Edit copy in `scripts/build-usnote.mjs` and appearance in `public/usnote/styles.css`, then run `npm run build` and `npm run check`. The pages have no JavaScript or third-party dependencies. The icon is the unchanged Usnote brand master from the app repository. The diary illustration is fictional example content, not a screenshot or user data. Support uses the existing corporate email. All three pages link to the iOS app on the App Store (ID 6834614043). These pages do not replace the app's own privacy policy or terms.
+Edit copy in `scripts/build-usnote.mjs` and appearance in `public/usnote/styles.css`, then run `npm run build` and `npm run check`. The pages have no JavaScript or third-party dependencies. The icon is the unchanged Usnote brand master from the app repository. The localized app screenshots come from isolated sample-data captures in the app repository, not production user data. Support uses the existing corporate email. All three pages link to the iOS app on the App Store (ID 6834614043). These pages do not replace the app's own privacy policy or terms.
 
 Company website for https://comino.co.jp, hosted on Cloudflare Pages (Free).
 

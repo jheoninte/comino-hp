@@ -1,4 +1,5 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 
 export const usnotePages = [
   { lang: 'ja', path: '/usnote/', title: 'Usnote — ふたりの交換日記', description: '何気ない一日を、ふたりの思い出に。Usnoteは、大切な人と日記や写真を分かち合うカップルのためのアプリです。', headline: '何気ない一日を、<br>ふたりの思い出に。', intro: '今日あったこと、伝えたい気持ち。<br>大切な人と綴る、ふたりの交換日記。', more: 'Usnoteについて', contact: 'お問い合わせ', skip: '本文へスキップ', sample: '日記のイメージ', date: '日曜日、ふたりの時間', note: '帰り道、少し遠回り。', entry: 'いつもの道も、一緒に歩くとちょっと特別。<br>今日の小さな幸せを、ここに。', features: 'ふたりのペースで、少しずつ。', items: [['日々を綴る', '長い文章じゃなくても大丈夫。今日の出来事や気持ちを、言葉と写真で残せます。'], ['大切な人とつながる', '招待コードでパートナーとつながり、日記を分かち合うふたりの空間に。'], ['思い出を振り返る', 'カレンダーから日記をたどって、何気ない一日も、大切な記念日も。']], support: 'Usnoteのサポート', supportText: 'ご質問やお困りのことがありましたら、<br>アプリ名「Usnote」を添えてメールでご連絡ください。', company: '運営会社', mail: 'メールで問い合わせる', language: '言語' },
@@ -13,6 +14,8 @@ const badgeWidths = { ja: 108.85157, ko: 129.70071, en: 119.66407 };
 // The web app has not launched yet. Keep the button disabled until its URL is supplied.
 const webUrl = null;
 const webLabels = { ja: 'Web版', ko: '웹 버전', en: 'Web version' };
+const comingSoon = { ja: '準備中', ko: '준비 중', en: 'Coming soon' };
+const stylesheetVersion = createHash('sha256').update(readFileSync(new URL('../public/usnote/styles.css', import.meta.url))).digest('hex').slice(0, 10);
 for (const p of usnotePages) {
   const directory = new URL(`../public${p.path}`, import.meta.url);
   mkdirSync(directory, { recursive: true });
@@ -25,7 +28,7 @@ for (const p of usnotePages) {
   <title>${p.title}</title>
   <meta name="description" content="${p.description}">
   <meta name="robots" content="index,follow,max-image-preview:large">
-  <meta name="theme-color" content="#faf8f5">
+  <meta name="theme-color" content="#ffffff">
   <link rel="canonical" href="${origin}${p.path}">
   ${alternates}
   <meta property="og:type" content="website">
@@ -38,7 +41,8 @@ for (const p of usnotePages) {
   <meta name="twitter:card" content="summary">
   <link rel="icon" type="image/png" href="/usnote/assets/icon.png">
   <link rel="apple-touch-icon" href="/usnote/assets/icon.png">
-  <link rel="stylesheet" href="/usnote/styles.css">
+${p.lang !== 'en' ? `<link rel="stylesheet" href="/assets/fonts/${p.lang === 'ja' ? 'jp' : 'kr'}/wght.css">` : ''}
+  <link rel="stylesheet" href="/usnote/styles.css?v=${stylesheetVersion}">
 </head>
 <body>
   <a class="skip" href="#main">${p.skip}</a>
@@ -48,8 +52,8 @@ for (const p of usnotePages) {
   </header>
   <main id="main">
     <section class="hero wrap" aria-labelledby="headline">
-      <div class="hero-copy"><p class="tagline" lang="en">Our little moments, together.</p><h1 id="headline">${p.headline}</h1><p class="intro">${p.intro}</p><div class="hero-actions"><a class="app-store-badge" href="${iosDownloadUrl}"><img src="/usnote/assets/app-store-${p.lang}.svg" width="${badgeWidths[p.lang]}" height="40" alt="${downloadLabels[p.lang]}"></a>${webUrl ? `<a class="button button-web" href="${webUrl}">${webLabels[p.lang]}</a>` : `<button class="button button-web" type="button" disabled>${webLabels[p.lang]}</button>`}</div></div>
-      <figure class="diary" aria-label="${p.sample}"><div class="diary-top"><span>usnote.</span><span aria-hidden="true">♡</span></div><div class="diary-entry"><p class="diary-date">${p.date}</p><div class="symbol"><img src="/usnote/assets/icon.png" width="112" height="112" alt=""></div><h2>${p.note}</h2><p>${p.entry}</p></div><figcaption>${p.sample}</figcaption></figure>
+      <div class="hero-copy"><h1 id="headline">${p.headline}</h1><p class="intro">${p.intro}</p><div class="hero-actions"><a class="app-store-badge" href="${iosDownloadUrl}"><img src="/usnote/assets/app-store-${p.lang}.svg" width="${badgeWidths[p.lang]}" height="40" alt="${downloadLabels[p.lang]}"></a>${webUrl ? `<a class="button-web" href="${webUrl}">${webLabels[p.lang]}</a>` : `<button class="button-web" type="button" disabled><span>${webLabels[p.lang]}</span><span class="availability">${comingSoon[p.lang]}</span></button>`}</div><p class="tagline" lang="en">Our little moments, together.</p></div>
+      <figure class="product-preview"><div class="preview-stage"><div class="phone"><div class="phone-top" aria-hidden="true"><span>usnote.</span><span>♡</span></div><img class="app-screen" src="/usnote/assets/diary-${p.lang}.webp" width="780" height="1688" alt="${p.sample}" fetchpriority="high"></div></div><figcaption>${p.sample}</figcaption></figure>
     </section>
     <section class="about wrap" id="about" aria-labelledby="about-title"><h2 id="about-title">${p.features}</h2><div class="features">${p.items.map(([heading, body]) => `<article><h3>${heading}</h3><p>${body}</p></article>`).join('')}</div></section>
     <section class="support wrap" id="support" aria-labelledby="support-title"><div><h2 id="support-title">${p.support}</h2><p>${p.supportText}</p></div><a class="contact" href="mailto:info@comino.co.jp?subject=Usnote">${p.mail}<span>info@comino.co.jp</span></a></section>
