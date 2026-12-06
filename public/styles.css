@@ -2487,3 +2487,16 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 
 @media(max-width:360px){.header nav{gap:7px}.header nav a{font-size:10px}.hero .actions{gap:14px}.hero .text-link{font-size:11px}.hero h1{font-size:34px}html[lang="ko"] .hero h1{font-size:31px}}
+
+/* Usnote follows the Comino app presentation within the app section. */
+.usnote-product { clear:both; display:flex; align-items:flex-start; gap:28px; margin-top:48px; padding-top:40px; border-top:1px solid var(--line, #e6e1e9); }
+.usnote-product-icon { flex:0 0 96px; width:96px; height:96px; border-radius:20px; }
+.usnote-product-copy { min-width:0; }
+.usnote-product-copy h3 { margin:0 0 14px; font-size:26px; line-height:1.5; letter-spacing:-.025em; }
+.usnote-product-copy p { margin:0 0 18px; font-size:15px; line-height:1.95; }
+@media(max-width:600px) {
+ .usnote-product { gap:18px; margin-top:32px; padding-top:28px; }
+ .usnote-product-icon { flex-basis:64px; width:64px; height:64px; border-radius:14px; }
+ .usnote-product-copy h3 { font-size:20px; margin-bottom:10px; }
+ .usnote-product-copy p { font-size:13px; }
+}
