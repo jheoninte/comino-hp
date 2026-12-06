@@ -16,5 +16,5 @@ assert.equal((terms.match(/<h2>/g) || []).length, 16, 'All 16 terms sections mus
 const privacy = readFileSync(new URL('privacy.html', root), 'utf8');
 assert.equal((privacy.match(/<h2>/g) || []).length, 8);
 const legal = readFileSync(new URL('tokushoho.html', root), 'utf8');
-assert.equal((legal.match(/<h2>/g) || []).length, 10);
+assert.equal((legal.match(/<h2>/g) || []).length, 12);
 console.log('Checked pages, internal links, section anchors, contact email, and all legal sections.');
