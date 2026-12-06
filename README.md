@@ -29,3 +29,7 @@ The website is static and uses no database, paid services or external font servi
 ## Domain configuration
 
 Domain registration and renewal remain with XServer Domain. Cloudflare nameservers assigned to this domain are `eugene.ns.cloudflare.com` and `hazel.ns.cloudflare.com`. Preserve all five existing Google Workspace MX records and both Google site-verification TXT records. Domain renewal charges remain separate from free DNS and hosting.
+
+## Languages
+
+Japanese is the default at `/`. Korean is available at `/ko/` through the header language links. `scripts/build-ko.mjs` translates the shared homepage layout during the build. Legal documents remain the original Japanese versions and are explicitly labeled as Japanese in the Korean footer. Registration numbers remain in every footer and in the Japanese sales disclosure, rather than the company overview table.

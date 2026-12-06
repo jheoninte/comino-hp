@@ -1,13 +1,13 @@
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import assert from 'node:assert/strict';
 const root = new URL('../public/', import.meta.url);
-for (const name of readdirSync(root).filter(f => f.endsWith('.html'))) {
+for (const name of readdirSync(root, { recursive: true }).filter(f => f.endsWith('.html'))) {
   const html = readFileSync(new URL(name, root), 'utf8');
-  assert(html.includes('lang="ja"'), `${name}: missing Japanese language`);
+  assert(html.includes(name.startsWith('ko') ? 'lang="ko"' : 'lang="ja"'), `${name}: incorrect page language`);
   assert(html.includes('name="viewport"'), `${name}: missing viewport`);
   assert(!html.includes('cs@comino.app'), `${name}: obsolete contact`);
   for (const [, path] of html.matchAll(/(?:href|src)="(\/[^"#?]*)(?:[?#][^"]*)?"/g)) {
-    assert(existsSync(new URL('.' + (path === '/' ? '/index.html' : path), root)), `${name}: broken local reference ${path}`);
+    assert(existsSync(new URL('.' + (path.endsWith('/') ? path + 'index.html' : path), root)), `${name}: broken local reference ${path}`);
   }
   for (const [, id] of html.matchAll(/href="#([^"]+)"/g)) assert(html.includes(`id="${id}"`), `${name}: missing anchor ${id}`);
 }
