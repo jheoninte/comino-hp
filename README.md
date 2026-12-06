@@ -28,7 +28,7 @@ npm run check
 
 Cloudflare Pages settings: production branch `main`, framework `None`, build command `npm run build`, output directory `public`.
 
-Edit `public/index.html` and `public/styles.css` for homepage changes. Legal policy originals are retained in `content/legal-source.json`; `scripts/build-legal.mjs` generates the published copies and applies the owner's requested contact address. See `content/SOURCES.md` for provenance.
+Edit `public/index.html` and `public/corporate.css` for corporate homepage changes; `public/styles.css` retains shared base and font styles. Legal policy originals are retained in `content/legal-source.json`; `scripts/build-legal.mjs` generates the published copies and applies the owner's requested contact address. See `content/SOURCES.md` for provenance.
 
 The website is static and uses no database, paid services or external font services. Contact links open the visitor's email application.
 

@@ -1,16 +1,16 @@
 # Comino visual direction
 
-The owner initially requested mnatura.app's spacious light corporate style, then requested more deliberate design and less of a generic AI template. Keep the light canvas, purple brand, two-business structure and Japanese default; replace centered slogans, gradient surfaces and decorative value cards with specific content and official game imagery.
+## Current corporate direction — 2026-12-06
 
-The visual anchor is Comino character artwork beside a Japanese editorial headline. Other sections remain quiet: an asymmetric company introduction, two-column game genres, text-led business-support list and corporate information table.
+The owner requested an Apple- and Instagram-inspired refinement. This supersedes the earlier purple corporate palette and asymmetric hero. Use Apple's restrained hierarchy, neutral surfaces, generous space and clear blue actions; confine Instagram-inspired coral/pink/purple to the small existing C brand mark. The official Comino artwork provides the main visual character.
 
-Palette: paper #FFFEFD, lavender surface #F5F3F7, ink #29232E, muted #68616D, plum #624578, contact panel #33273E. No decorative gradients or generic statistics.
+Palette: white #FFFFFF, surface #F5F5F7, ink #1D1D1F, muted #6E6E73, action #0071E3 and link #0066CC. The brand mark alone blends #F9A04B, #E1306C and #833AB4. Contact uses ink with white text. No decorative background gradients or invented statistics.
 
-Type: one self-hosted family per language throughout: Noto Sans JP Variable for Japanese and Noto Sans KR Variable for Korean, including headings, Latin text, navigation and company information. Variable weights provide hierarchy without switching families. Fontsource 5.3.1, SIL Open Font License; unicode subsets load only as needed.
+Type: Apple system fonts where available, with the existing self-hosted Noto Sans JP/KR variable fonts as fallbacks. Hero headings reach 64px desktop with 1.28 line height; body copy uses 15–17px with 1.65–1.85 line height. Preserve readable mobile type and visible keyboard focus.
 
-Layout: 1100px information grid, 1160px hero; left-aligned. One substantive artwork feature in the hero. Buttons have 5px corners; media has 5–6px corners. No universal pill/card treatment.
+Layout: centered headline and actions above a wide official Comino image; company introduction, app catalogue (Comino followed by Usnote), Japan business support, company information and contact retain their content and order. Two-column image links have 14px corners; blue action buttons use 24px corners. A light translucent header becomes opaque for reduced transparency preferences. Responsive down to 320px, no hidden-on-load content or autoplay.
 
-Mobile: language choices beside brand, navigation on second row. Hero stacks. All links have 40–44px target height. Visible focus, reduced motion, no hidden-on-load content or autoplay.
+Implementation: `public/corporate.css` applies only to `body.corporate` on the Japanese and Korean company homepages. Existing shared base/typography files remain in place; legal and Usnote pages retain their own presentation. Homepages include a versioned corporate stylesheet URL.
 
 ## Content constraints
 
