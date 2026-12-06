@@ -9,6 +9,9 @@ export const usnotePages = [
 const origin = 'https://comino.co.jp';
 const iosDownloadUrl = 'https://apps.apple.com/us/app/us-today-couple-diary/id6834614043';
 const downloadLabels = { ja: 'App Storeからダウンロード', ko: 'App Store에서 다운로드', en: 'Download on the App Store' };
+// Set the public web app URL once confirmed; the Firebase project currently returns 404.
+const webUrl = null;
+const webLabels = { ja: 'Web版', ko: '웹 버전', en: 'Web version' };
 for (const p of usnotePages) {
   const directory = new URL(`../public${p.path}`, import.meta.url);
   mkdirSync(directory, { recursive: true });
@@ -44,13 +47,13 @@ for (const p of usnotePages) {
   </header>
   <main id="main">
     <section class="hero wrap" aria-labelledby="headline">
-      <div class="hero-copy"><p class="tagline" lang="en">Our little moments, together.</p><h1 id="headline">${p.headline}</h1><p class="intro">${p.intro}</p><div class="hero-actions"><a class="button" href="${iosDownloadUrl}">${downloadLabels[p.lang]}</a><a class="learn-more" href="#about">${p.more}</a></div></div>
+      <div class="hero-copy"><p class="tagline" lang="en">Our little moments, together.</p><h1 id="headline">${p.headline}</h1><p class="intro">${p.intro}</p><div class="hero-actions"><a class="button" href="${iosDownloadUrl}">${downloadLabels[p.lang]}</a>${webUrl ? `<a class="button button-web" href="${webUrl}">${webLabels[p.lang]}</a>` : ''}</div></div>
       <figure class="diary" aria-label="${p.sample}"><div class="diary-top"><span>usnote.</span><span aria-hidden="true">♡</span></div><div class="diary-entry"><p class="diary-date">${p.date}</p><div class="symbol"><img src="/usnote/assets/icon.png" width="112" height="112" alt=""></div><h2>${p.note}</h2><p>${p.entry}</p></div><figcaption>${p.sample}</figcaption></figure>
     </section>
     <section class="about wrap" id="about" aria-labelledby="about-title"><h2 id="about-title">${p.features}</h2><div class="features">${p.items.map(([heading, body]) => `<article><h3>${heading}</h3><p>${body}</p></article>`).join('')}</div></section>
     <section class="support wrap" id="support" aria-labelledby="support-title"><div><h2 id="support-title">${p.support}</h2><p>${p.supportText}</p></div><a class="contact" href="mailto:info@comino.co.jp?subject=Usnote">${p.mail}<span>info@comino.co.jp</span></a></section>
   </main>
-  <footer class="footer wrap"><a href="${p.lang === 'ko' ? '/ko/' : '/'}">${p.company} · COMINO Inc.</a><small>© COMINO Inc. All rights reserved.</small></footer>
+  <footer class="footer wrap"><nav class="footer-links" aria-label="${{ja:'関連情報',ko:'약관 및 문의',en:'Legal and contact'}[p.lang]}"><a href="/terms.html" lang="ja">利用規約</a><a href="/privacy.html" lang="ja">プライバシーポリシー</a><a href="/tokushoho.html" lang="ja">特定商取引法に基づく表記</a><a href="mailto:info@comino.co.jp" lang="ja">お問い合わせ</a></nav><div class="footer-bottom"><a href="${p.lang === 'ko' ? '/ko/' : '/'}">${p.company} · COMINO Inc.</a><small>© COMINO Inc. All rights reserved.</small></div></footer>
 </body>
 </html>
 `);
