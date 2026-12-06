@@ -11,9 +11,9 @@ const origin = 'https://comino.co.jp';
 const iosDownloadUrl = 'https://apps.apple.com/us/app/us-today-couple-diary/id6834614043';
 const downloadLabels = { ja: 'App Storeからダウンロード', ko: 'App Store에서 다운로드', en: 'Download on the App Store' };
 const badgeWidths = { ja: 108.85157, ko: 129.70071, en: 119.66407 };
-// The web app has not launched yet. Keep the button disabled until its URL is supplied.
-const webUrl = null;
-const webLabels = { ja: 'Web版', ko: '웹 버전', en: 'Web version' };
+// Link directly so the deployed web-app worker does not need to replace a disabled control.
+const webUrl = 'https://www.comino.co.jp/usnote/app/';
+const webLabels = { ja: 'Webではじめる', ko: '웹에서 시작하기', en: 'Get started on the web' };
 const comingSoon = { ja: '準備中', ko: '준비 중', en: 'Coming soon' };
 const footerLabels = {
   ja: { terms: '利用規約', privacy: 'プライバシーポリシー', contact: 'お問い合わせ' },
