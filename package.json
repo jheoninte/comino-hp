@@ -4,7 +4,7 @@
   "private": true,
   "description": "Comino corporate website on Cloudflare Pages",
   "scripts": {
-    "build": "node scripts/build-legal.mjs && node scripts/build-ko.mjs && node scripts/build-seo.mjs && node scripts/build-usnote.mjs && node scripts/build-links.mjs",
+    "build": "node scripts/build-legal.mjs && node scripts/build-ko.mjs && node scripts/build-seo.mjs && node scripts/build-usnote.mjs && node scripts/build-neon-trickster.mjs && node scripts/build-links.mjs",
     "check": "node scripts/check.mjs && node scripts/check-seo.mjs"
   },
   "engines": {
