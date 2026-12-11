@@ -11,6 +11,7 @@ function updateLinks(directory) {
       const original = readFileSync(path, 'utf8');
       const updated = original.replace(/<a\b[^>]*>/g, tag => {
         const href = tag.match(/\bhref="([^"]+)"/)?.[1];
+        if (/\bdata-site-nav\b/.test(tag)) return tag.replace(/\s(?:target|rel)="[^"]*"/g, '');
         if (!href || /^(?:#|mailto:|tel:)/.test(href) || href.includes('/#') ||
             /\blang=/.test(tag) || /\bclass="[^"]*\b(?:brand|wordmark|skip|legal-back)\b/.test(tag)) return tag;
         return tag.replace(/\s(?:target|rel)="[^"]*"/g, '').replace(/>$/, ' target="_blank" rel="noopener noreferrer">');

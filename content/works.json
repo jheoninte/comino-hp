@@ -1,0 +1,116 @@
+[
+  {
+    "id": "comino",
+    "title": "Comino",
+    "type": {
+      "ja": "ストーリーゲーム",
+      "ko": "스토리 게임"
+    },
+    "description": {
+      "ja": "選択肢から始まる、あなただけの物語。恋愛、異世界、日常を舞台にしたストーリーゲーム。",
+      "ko": "선택에서 시작되는 나만의 이야기. 로맨스, 이세계, 일상을 배경으로 펼쳐지는 스토리 게임입니다."
+    },
+    "cover": "/assets/comino-stories.avif",
+    "url": "https://www.comino.app/",
+    "linkType": "official",
+    "genres": true
+  },
+  {
+    "id": "usnote",
+    "title": "Usnote",
+    "type": {
+      "ja": "ふたりの日記",
+      "ko": "커플 일기장"
+    },
+    "description": {
+      "ja": "世界にひとつだけの、ふたりの空間。大切な人と日記や写真を分かち合い、思い出を重ねるアプリ。",
+      "ko": "세상에 단 하나뿐인 우리의 공간. 소중한 사람과 일기와 사진을 나누며 둘만의 추억을 쌓는 앱입니다."
+    },
+    "icon": "/usnote/assets/icon.png",
+    "screens": [
+      "/usnote/assets/diary-ko.webp",
+      "/assets/works/usnote-screen-ko.webp"
+    ],
+    "screensJa": [
+      "/usnote/assets/diary-ja.webp",
+      "/assets/works/usnote-screen-ja.webp"
+    ],
+    "url": "/usnote/",
+    "urlKo": "/usnote/ko/",
+    "linkType": "details",
+    "store": "https://apps.apple.com/us/app/us-today-couple-diary/id6834614043"
+  },
+  {
+    "id": "cctv-room-301",
+    "title": "CCTV Room 301",
+    "type": {
+      "ja": "ミステリー・推理",
+      "ko": "미스터리·추리"
+    },
+    "description": {
+      "ja": "防犯カメラの映像を巻き戻し、わずかな違和感を手がかりに事件の真相を探るミステリーゲーム。",
+      "ko": "CCTV 영상을 되감고 작은 위화감을 단서로 사건의 진상을 추리하는 미스터리 게임입니다."
+    },
+    "icon": "/assets/works/cctv-room-301-icon.webp",
+    "screens": [
+      "/assets/works/cctv-room-301-screen-1.webp",
+      "/assets/works/cctv-room-301-screen-2.webp"
+    ],
+    "url": "https://apps.apple.com/us/app/cctv-room-301-mystery-game/id6845007772",
+    "linkType": "store"
+  },
+  {
+    "id": "voltarc",
+    "title": "VOLTARC",
+    "type": {
+      "ja": "レトロ・シューティング",
+      "ko": "레트로 슈팅"
+    },
+    "description": {
+      "ja": "戦闘機を操り、弾幕をくぐり抜ける。機体や武器を強化して挑む、縦スクロールのアーケードシューティング。",
+      "ko": "전투기를 조종해 탄막을 피하고, 기체와 무기를 강화하며 도전하는 세로 스크롤 아케이드 슈팅 게임입니다."
+    },
+    "icon": "/assets/works/voltarc-icon.webp",
+    "screens": [
+      "/assets/works/voltarc-screen-1.webp",
+      "/assets/works/voltarc-screen-2.webp"
+    ],
+    "url": "https://apps.apple.com/us/app/voltarc-retro-air-shooter/id6834131342",
+    "linkType": "store"
+  },
+  {
+    "id": "chronicle-squad",
+    "title": "Chronicle Squad",
+    "type": {
+      "ja": "3DピクセルRPG",
+      "ko": "3D 픽셀 RPG"
+    },
+    "description": {
+      "ja": "傭兵たちとパーティーを組んで冒険へ。3Dピクセルの世界を旅する、片手で遊べるファンタジーRPG。",
+      "ko": "용병들과 파티를 꾸려 모험을 떠나세요. 3D 픽셀 세계를 여행하는 한 손 조작 판타지 RPG입니다."
+    },
+    "icon": "/assets/works/chronicle-squad-icon.webp",
+    "screens": [
+      "/assets/works/chronicle-squad-screen-1.webp",
+      "/assets/works/chronicle-squad-screen-2.webp"
+    ],
+    "url": "https://apps.apple.com/us/app/chronicle-squad-3d-pixel-rpg/id6835459492",
+    "linkType": "store"
+  },
+  {
+    "id": "neon-trickster",
+    "title": "Neon Trickster",
+    "type": {
+      "ja": "トラップ・アクション",
+      "ko": "트랩 액션"
+    },
+    "description": {
+      "ja": "ネオンのステージで罠を見極め、出口を目指す。短いステージを繰り返し楽しめる、横画面アクションゲーム。",
+      "ko": "네온 스테이지의 함정을 파악하고 출구를 향해 도전하세요. 짧은 스테이지를 반복해서 즐기는 횡화면 액션 게임입니다."
+    },
+    "icon": "/neon-trickster/icon.png",
+    "url": "/neon-trickster/",
+    "linkType": "details",
+    "demo": "https://neon-trickster.storygames.dev/"
+  }
+]

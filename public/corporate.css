@@ -157,3 +157,13 @@ body.corporate .hero-copy { max-width:680px; font-size:17px; line-height:1.75; l
  html[lang="ja"] body.corporate .hero-copy br { display:none; }
  html[lang="ja"] body.corporate .hero-copy { text-wrap:pretty; max-width:34em; }
 }
+/* Main page directs the complete app/game catalogue to WORKS. */
+.corporate .works-teaser>.container { display:flex; justify-content:space-between; align-items:center; gap:32px; }
+.corporate .works-teaser h2 { letter-spacing:-.035em; margin:0 0 18px; }
+.corporate .works-teaser p { font-size:16px; line-height:1.8; margin:0; }
+.corporate .works-teaser .button { flex-shrink:0; }
+@media(max-width:600px) {
+ .corporate .works-teaser>.container { flex-direction:column; align-items:flex-start; gap:24px; }
+ .corporate .works-teaser p { font-size:14px; }
+ .corporate .header nav { gap:0 20px; }
+}

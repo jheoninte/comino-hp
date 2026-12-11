@@ -2,6 +2,12 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 
 // Generate the Korean homepage from the Japanese layout so structure stays aligned.
 const translations = [
+ ['href="/works/"', 'href="/ko/works/"'],
+ ['作品を見る', '작품 보기'],
+ ['作品一覧を見る', '작품 목록 보기'],
+ ['すべての作品を見る', '모든 작품 보기'],
+ ['物語を楽しむゲームから、日常を分かち合うアプリまで。', '이야기를 즐기는 게임부터 일상을 나누는 앱까지.'],
+ ['COMINOのアプリ・ゲームをご紹介します。', 'COMINO의 앱과 게임을 만나보세요.'],
  ['Usnote - ふたりの日記', 'Usnote - 커플 일기장'],
  ['世界にひとつだけの、ふたりの空間', '세상에 단 하나뿐인 우리의 공간'],
  ['大切な人と、ふたりだけの思い出を重ねていこう', '소중한 사람과 둘만의 추억을 쌓아보세요'],

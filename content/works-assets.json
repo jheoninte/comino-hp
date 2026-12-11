@@ -1,0 +1,42 @@
+{
+  "retrieved": "2026-12-12",
+  "source": "Apple iTunes Lookup API / US App Store",
+  "apps": [
+    {
+      "slug": "cctv-room-301",
+      "id": "6845007772",
+      "title": "CCTV Room 301: Mystery Game",
+      "developer": "INTEREST, Inc.",
+      "url": "https://apps.apple.com/us/app/cctv-room-301-mystery-game/id6845007772?uo=4",
+      "images": {
+        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/c6/77/46c677e1-f23a-1faa-6f56-8c7d45fc7d4a/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg",
+        "screen-1": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f9/53/e2/f953e29f-3693-eeb2-f9e9-4a67c27a22c9/Gemini_Generated_Image_ziet85ziet85ziet.jpeg/320x480bb.jpg",
+        "screen-2": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/11/74/24/117424f2-7e33-0bf6-936d-47653fcbb193/Gemini_Generated_Image_ziet85ziet85ziet__U00281_U0029.jpeg/320x480bb.jpg"
+      }
+    },
+    {
+      "slug": "voltarc",
+      "id": "6834131342",
+      "title": "Voltarc: Retro Air Shooter",
+      "developer": "INTEREST, Inc.",
+      "url": "https://apps.apple.com/us/app/voltarc-retro-air-shooter/id6834131342?uo=4",
+      "images": {
+        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d8/54/fb/d854fb34-0db2-e0bf-7d27-fa261c8b02b3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+        "screen-1": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/a6/2b/f7a62b5a-c4ab-4b79-c4c1-bd8d1b9d9c01/01-title.png/320x480bb.jpg",
+        "screen-2": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/a1/d7/c1a1d7d8-c9bd-e9f2-19ab-b7d66a262275/02-combat.png/320x480bb.jpg"
+      }
+    },
+    {
+      "slug": "chronicle-squad",
+      "id": "6835459492",
+      "title": "Chronicle Squad: 3D Pixel RPG",
+      "developer": "INTEREST, Inc.",
+      "url": "https://apps.apple.com/us/app/chronicle-squad-3d-pixel-rpg/id6835459492?uo=4",
+      "images": {
+        "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/c2/e3/98c2e3d8-6bb0-ca68-c758-8e16d11e3395/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg",
+        "screen-1": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/68/cd/1268cd60-0194-fb92-6cfe-9086cd4ffa14/06-title-screen.png/320x480bb.jpg",
+        "screen-2": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/e2/95/c4e29590-d896-7d4f-0216-fa5af4cd0ee5/03-village.png/320x480bb.jpg"
+      }
+    }
+  ]
+}

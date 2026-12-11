@@ -47,3 +47,9 @@ Japanese is the default at `/`. Korean is available at `/ko/` through the header
 Design review uses the installed Vercel `web-design-guidelines` skill (https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines) and the existing frontend-design skill.
 
 Fonts: self-hosted Noto Sans JP Variable and Noto Sans KR Variable (Fontsource 5.3.1). SIL Open Font License copies are in `public/assets/fonts/jp/LICENSE` and `public/assets/fonts/kr/LICENSE`. Each language uses one family across headings and body text.
+
+## WORKS catalogue
+
+`/works/` (Japanese) and `/ko/works/` (Korean) contain six apps/games. The main navigation uses COMPANY, WORKS, BUSINESS and CONTACT in both languages. COMPANY, BUSINESS and CONTACT link to homepage sections; WORKS is a separate page. Primary site navigation stays in the same tab. Product/store links retain the existing separate-tab behavior.
+
+Edit `content/works.json` for the catalogue and `public/works.css` for its layout. `scripts/build-works.mjs` generates both localized pages using the corporate header/footer and adds them to the sitemap after the other page generators. Run `npm run build` and `npm run check`. The build uses local assets and needs no network requests. `content/works-assets.json` records official Apple asset provenance; screenshots and icons are optimized as WebP in `public/assets/works/`. Usnote screenshots use the app's existing isolated sample-data captures.
